@@ -12,7 +12,7 @@
     },
     "shortcuts": [
         [
-            "EVKey64.exe",
+            "x64/EVKey64.exe",
             "EVKey"
         ]
     ]
