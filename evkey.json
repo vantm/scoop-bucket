@@ -3,7 +3,7 @@
     "description": "Vietnamese Keyboard",
     "license": "MIT",
     "version": "v6.1.1",
-    "bin": "EVKey64.exe",
+    "bin": "x64/EVKey64.exe",
     "architecture": {
         "64bit": {
             "url": "https://github.com/lamquangminh/EVKey/releases/download/Release/EVKey.zip",
@@ -13,7 +13,7 @@
     "shortcuts": [
         [
             "EVKey64.exe",
-            "x64"
+            "EVKey"
         ]
     ]
 }
